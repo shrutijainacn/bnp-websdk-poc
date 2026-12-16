@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accounts | HB</title><link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+<script src="https://assets.adobedtm.com/e72b4113c11a/ded7db1f7643/launch-c597a7f8c674-development.min.js"></script></head>
+<body><header data-region="header"><div class="logo">HB<span class="badge" id="state"></span></div><nav><a href="dashboard.html" data-link-name="dashboard">Dashboard</a><a href="accounts.html" data-link-name="accounts">Accounts</a><a href="transfer.html" data-link-name="transfer">Transfer</a><a href="#" data-link-name="logout" onclick="doLogout();return false;">Logout</a></nav></header>
+<main>
+<h1>Current Account ••4521</h1><div class="card" data-region="transactions"><table><tr><th>Date</th><th>Description</th><th>Amount</th></tr>
+<tr><td>05 Dec 2026</td><td>Salary</td><td>+ € 3,200.00</td></tr><tr><td>04 Dec 2026</td><td>Grocery Store</td><td>- € 86.40</td></tr>
+<tr><td>02 Dec 2026</td><td>Electricity Bill</td><td>- € 74.10</td></tr><tr><td>01 Dec 2026</td><td>Rent</td><td>- € 1,150.00</td></tr></table>
+<p><a class="btn alt" href="#" data-link-name="download statement">Download statement</a></p></div></main>
+<footer data-region="footer">Sample HB site for tracking validation. Add <code>?debug</code> to the URL to view digitalData. | <a href="../index.html" data-link-name="all sites">All sites</a></footer>
+<pre id="dl"></pre>
+<script>pageLoad({"pageName": "hb:accounts:transactions", "siteSection": "online banking", "pageType": "account details", "auth": "post"});</script></body></html>

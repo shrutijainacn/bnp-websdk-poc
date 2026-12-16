@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transfer | Bank</title><link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+<script src="https://assets.adobedtm.com/e72b4113c11a/4c5ef991e1a5/launch-107c84ef2e6f-development.min.js"></script>
+</head>
+<body><header data-region="header"><div class="logo">Bank<span class="badge" id="state"></span></div><nav><a href="dashboard.html" data-link-name="dashboard">Dashboard</a><a href="accounts.html" data-link-name="accounts">Accounts</a><a href="transfer.html" data-link-name="transfer">Transfer</a><a href="#" data-link-name="logout" onclick="doLogout();return false;">Logout</a></nav></header>
+<main>
+<div class="card" style="max-width:480px;margin:auto" data-region="transfer form"><h2>Make a transfer</h2><form id="tf">
+<div class="f"><label>From</label><select><option>Current Account ••4521</option><option>Savings Account ••7788</option></select></div>
+<div class="f"><label>Beneficiary</label><select><option>John Smith</option><option>Jane Doe</option></select></div>
+<div class="f"><label>Amount (€)</label><input id="amt" type="number" min="1"></div><div class="err" id="terr"></div>
+<button class="btn" type="submit" data-link-name="submit transfer">Submit transfer</button></form>
+<p id="ok" style="display:none;font-weight:600">Transfer successful.</p></div>
+<script>
+tf.addEventListener('submit', function (e) { e.preventDefault();
+  if (!(amt.value > 0)) { terr.textContent = 'Enter a valid amount.'; return; }
+  terr.textContent = ''; tf.style.display = 'none'; ok.style.display = 'block'; });
+</script></main>
+<footer data-region="footer">Sample Bank site for tracking validation. Add <code>?debug</code> to the URL to view digitalData. | <a href="../index.html" data-link-name="all sites">All sites</a></footer>
+<pre id="dl"></pre>
+<script>pageLoad({"pageName": "bank:transfer", "siteSection": "online banking", "pageType": "transaction", "auth": "post"});</script></body></html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard | Bank Pro</title><link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
+<script src="https://assets.adobedtm.com/e72b4113c11a/4c5ef991e1a5/launch-107c84ef2e6f-development.min.js"></script>
+</head>
+<body><header data-region="header"><div class="logo">Bank Pro<span class="badge" id="state"></span></div><nav><a href="dashboard.html" data-link-name="dashboard">Dashboard</a><a href="accounts.html" data-link-name="accounts">Accounts</a><a href="transfer.html" data-link-name="transfer">Transfer</a><a href="#" data-link-name="logout" onclick="doLogout();return false;">Logout</a></nav></header>
+<main>
+<h1>Welcome back, Demo User</h1>
+<!-- Personalisation zone: Web SDK replaces the inner content -->
+<section id="dashboard-banner" class="banner" data-region="dashboard banner" aria-live="polite">
+    <div class="banner-default">
+        <h3 id="header-text">Grow your savings</h3>
+        <p id="para-text">Earn up to 3.5% interest with a Savings Account.</p>
+        <a id="button" class="btn alt" href="products.html#savings" data-link-name="banner default savings">Find out more</a>
+    </div>
+</section>
+<div class="grid" data-region="account summary">
+<div class="card"><p>Current Account ••4521</p><div class="amt">€ 4,820.55</div></div>
+<div class="card"><p>Savings Account ••7788</p><div class="amt">€ 12,300.00</div></div>
+<div class="card"><p>Credit Card ••9012</p><div class="amt">€ -640.20</div></div></div>
+<div class="card" style="margin-top:20px" data-region="quick actions"><h3>Quick actions</h3>
+<a class="btn" href="transfer.html" data-link-name="make a transfer">Make a transfer</a> <a class="btn alt" href="accounts.html" data-link-name="view statements">View statements</a></div></main>
+<footer data-region="footer">Sample Bank Pro site for tracking validation. Add <code>?debug</code> to the URL to view digitalData. | <a href="../index.html" data-link-name="all sites">All sites</a></footer>
+<pre id="dl"></pre>
+<script>pageLoad({"pageName": "bank pro:dashboard", "siteSection": "online banking", "pageType": "dashboard", "auth": "post"});</script></body></html>
