@@ -7,6 +7,7 @@ var Bank = {
   logout: function () { sessionStorage.removeItem(this.key); }
 };
 
+
 window.digitalData = window.digitalData || {};
 
 // Safe wrapper: fires the Adobe Tags direct call rule if Tags is loaded
