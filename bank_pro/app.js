@@ -1,5 +1,5 @@
 // ===== Bank Pro - simulated session & tracking =====
-var SITE = { name: 'Bank Pro',bankName: 'bank', bankType: 'pro', ikpi: 'IKPI-100251', ter: 'TER-BANK-001' };
+var SITE = { name: 'Bank Pro',bankName: 'bank', bankType: 'pro', ikpi: 'IKPI-100252', ter: 'TER-BANK-001' };
 var Bank = {
   key: 'loggedIn_' + SITE.name,
   isLoggedIn: function () { return sessionStorage.getItem(this.key) === 'true'; },
